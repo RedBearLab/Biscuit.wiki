@@ -21,8 +21,8 @@ Biscuit 2.0 is an open source firmware for the TI CC2540 SoC, you can download i
    The characteristic is used to receive data from BLE central, with GATT_ PROP_ WRITE_NO_ RSP property. When CC2540 received data from BLE central, it will output the data via its UART TX.  
 
 3. UUID: **0x713D0004-503E-4C75-BA94-3148F18D941E**  
-   The characteristic is used to change the UART baud rate of CC2540, with GATT_ PROP_ READ and GATT_ PROP_ WRITE property. Reading the characteristic will get a string to show the current baud rate, such as "BAUD_57600". Writing the characteristic with one byte, from 0x00 to 0x04, will change the current baud rate.  
-	![Alt text](BLEMini_Tutorial\baudrate.jpg "baud rate")  
+   The characteristic is used to change the UART baud rate of CC2540, with GATT_ PROP_ READ and GATT_ PROP_ WRITE property. Reading the characteristic will get a string to show the current baud rate, such as "BAUD_57600". Writing the characteristic with one byte, from 0x00 to 0x04, will change the current baud rate.
+   ![Alt text](BLEMini_Tutorial\baudrate.jpg "baud rate")  
    Writing with the value out of the range or which length more than one byte makes no effect. The default baud rate once updated the firmware is 57600.
 
 4. UUID: **0x713D0005-503E-4C75-BA94-3148F18D941E**  
