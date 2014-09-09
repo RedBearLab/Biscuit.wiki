@@ -22,7 +22,7 @@ Biscuit 2.0 is an open source firmware for the TI CC2540 SoC, you can download i
 
 3. UUID: **0x713D0004-503E-4C75-BA94-3148F18D941E**  
    The characteristic is used to change the UART baud rate of CC2540, with GATT_ PROP_ READ and GATT_ PROP_ WRITE property. Reading the characteristic will get a string to show the current baud rate, such as "BAUD_57600". Writing the characteristic with one byte, from 0x00 to 0x04, will change the current baud rate.  
-	![Alt text](BLEMini_Tutorial\baudrate.jpg "baud rate")  
+	![Alt text](images\BLEMini_Tutorial\baudrate.jpg "baud rate")  
    Writing with the value out of the range or which length more than one byte makes no effect. The default baud rate once updated the firmware is 57600.
 
 4. UUID: **0x713D0005-503E-4C75-BA94-3148F18D941E**  
@@ -33,7 +33,7 @@ Biscuit 2.0 is an open source firmware for the TI CC2540 SoC, you can download i
 
 6. UUID: **0x713D0007-503E-4C75-BA94-3148F18D941E**  
    The characteristic is used to change the BLE TX Power, with GATT_ PROP_ READ and GATT_ PROP_ WRITE property. Reading the characteristic will get a string to show the current TX Power, such as "0 dBm". Writing the characteristic with one byte, from 0x00 to 0x03, will change the current TX Power.  
-	![Alt text](BLEMini_Tutorial\txpower.jpg "TX Power")  
+	![Alt text](images\BLEMini_Tutorial\txpower.jpg "TX Power")  
    Writing with the value out of the range or which length more than one byte makes no effect. The default TX Power once updated the firmware is 0 dBm.
 
 
@@ -51,7 +51,7 @@ Biscuit 2.0 is an open source firmware for the TI CC2540 SoC, you can download i
 5. Open "D:\IAR Systems8.2\SDK\BLE-CC254x-1.4.0\Projects\ble\Biscuit\CC2540DB\Biscuit.eww" with IAR IDE. Another way is that, open IAR IDE and click on "Menu bar > File > Open > Workspace...", navigate to "D:\IAR Systems8.2\SDK\BLE-CC254x-1.4.0\Projects\ble\Biscuit\CC2540DB" to select Biscuit.eww to open.  
 
 6. Choose the configuration you want to compile the project:  
-	![Alt text](BLEMini_Tutorial\configuration.png "configuration")  
+	![Alt text](images\BLEMini_Tutorial\configuration.png "configuration")  
 
 	- BLEMINI-USB: The configuration will generate a hex file that can be download and run from address 0x0, independent from bootloader. When BLE Mini is runnning and is connected to host PC via Micro USB, it will show a virtual comport on PC. Thus, data you want to send to BLE central or has received from BLE central will be transmitted through the virtual comport between BLE Mini and another device, such as PC. So the UART interface is left unused and change its baud rate through characteristic will make no effect.  
 	
