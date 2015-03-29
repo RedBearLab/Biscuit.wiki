@@ -1,1 +1,1 @@
-* [How to compile Biscuit firmware](https://github.com/RedBearLab/Biscuit/wiki/BLEMini_BiscuitCompile)
+* [How to compile Biscuit firmware](https://github.com/RedBearLab/Biscuit/wiki/BLEMini_BiscuitCompile) -- includes "Biscuit 2.0 Firmware Programmer's Guide" with documentation of the BLE Characteristics exposed by the firmware.
